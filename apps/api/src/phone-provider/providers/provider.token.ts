@@ -1,0 +1,1 @@
+export const PHONE_PROVIDERS = Symbol('PHONE_PROVIDERS')
